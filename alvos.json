@@ -1,0 +1,146 @@
+[
+  {
+    "id": "guitarras-eletricas",
+    "termo": "guitarra eletrica",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "usada", "capa", "bag", "correia", "cabo", "corda", "encordoamento", "suporte", "palheta", "miniatura", "escudo", "captador", "ponte"]
+  },
+  {
+    "id": "violoes-aco",
+    "termo": "violao aco",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "usada", "capa", "bag", "encordoamento", "corda", "suporte", "afinador", "capotraste", "roseta", "rastilho"]
+  },
+  {
+    "id": "pedais-guitarra",
+    "termo": "pedal efeito guitarra",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.45,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "fonte", "cabo", "patch", "velcro", "pedalboard", "case", "knobs"]
+  },
+  {
+    "id": "amplificador-guitarra",
+    "termo": "amplificador guitarra",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "capa", "alca", "cantoneira", "knob", "footswitch", "mini"]
+  },
+  {
+    "id": "interface-audio",
+    "termo": "interface de audio usb",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "usada", "cabo", "adaptador", "suporte", "case", "fonte"]
+  },
+  {
+    "id": "microfone-condensador",
+    "termo": "microfone condensador estudio",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.45,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "espuma", "pop filter", "cabo", "aranha", "shock mount", "braco"]
+  },
+  {
+    "id": "pneus-aro-14",
+    "termo": "pneu 175 65 r14",
+    "desconto_minimo_pct": 20,
+    "piso_proporcao_mediana": 0.65,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "remold", "meia vida", "parafuso", "bico", "calota", "roda", "camara"]
+  },
+  {
+    "id": "oleo-motor-5w20",
+    "termo": "oleo 5w20 sintetico 1l",
+    "desconto_minimo_pct": 20,
+    "piso_proporcao_mediana": 0.65,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["filtro", "aditivo", "vazio", "usado", "kit"]
+  },
+  {
+    "id": "acessorios-carro",
+    "termo": "acessorios automotivos",
+    "desconto_minimo_pct": 30,
+    "piso_proporcao_mediana": 0.45,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "sucata", "adesivo", "chaveiro", "cheirinho", "tampa valvula"]
+  },
+  {
+    "id": "furadeira-parafusadeira",
+    "termo": "furadeira parafusadeira",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "usada", "carvao", "mandril", "broca", "bateria avulsa", "maleta vazia", "bits"]
+  },
+  {
+    "id": "jogo-ferramentas",
+    "termo": "maleta jogo ferramentas",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "maleta vazia", "organizador vazio"]
+  },
+  {
+    "id": "fones-bluetooth",
+    "termo": "fone de ouvido bluetooth",
+    "desconto_minimo_pct": 30,
+    "piso_proporcao_mediana": 0.45,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "capa", "case", "borracha", "almofada", "cabo"]
+  },
+  {
+    "id": "smartwatch",
+    "termo": "smartwatch",
+    "desconto_minimo_pct": 30,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "pulseira", "pelicula", "carregador", "cabo", "capa", "case"]
+  },
+  {
+    "id": "ssd-nvme",
+    "termo": "ssd nvme 1tb",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.60,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "case", "adaptador", "dissipador", "parafuso", "gaveta"]
+  },
+  {
+    "id": "teclado-mecanico",
+    "termo": "teclado mecanico",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "keycaps", "switch", "cabo", "apoio", "removedor"]
+  },
+  {
+    "id": "cafeteira-eletrica",
+    "termo": "cafeteira eletrica",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "usada", "jarra", "filtro", "porta filtro", "tampa", "capsula"]
+  },
+  {
+    "id": "air-fryer",
+    "termo": "fritadeira eletrica air fryer",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.55,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "usada", "cesto", "forma", "papel", "silicone", "grelha", "tampa"]
+  },
+  {
+    "id": "utilidades-cozinha",
+    "termo": "jogo panelas inox",
+    "desconto_minimo_pct": 25,
+    "piso_proporcao_mediana": 0.50,
+    "limite_amostra": 40,
+    "bloquear_palavras": ["usado", "tampa avulsa", "cabo", "puxador", "escorredor"]
+  }
+]
