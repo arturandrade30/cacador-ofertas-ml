@@ -17,8 +17,10 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Instalar bibliotecas
-        run: pip install requests beautifulsoup4
+      - name: Instalar bibliotecas e navegador
+        run: |
+          pip install requests beautifulsoup4 playwright
+          playwright install chromium --with-deps
 
       - name: Executar monitor.py
         env:
